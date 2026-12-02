@@ -17,7 +17,7 @@
 
 O **Sabor Express** é uma aplicação de linha de comando (CLI) criada para praticar os fundamentos de programação em Python. Ela simula o back-office de um sistema de delivery, permitindo cadastrar e listar restaurantes por meio de um menu interativo.
 
-Projeto desenvolvido por mim durante o **4º período do curso de Análise e Desenvolvimento de Sistemas (ADS)**, com foco em lógica de programação, organização de código e boas práticas desde o início.
+Projeto desenvolvido por mim durante o **2º período do curso de Análise e Desenvolvimento de Sistemas (ADS)**, com foco em lógica de programação, organização de código e boas práticas desde o início.
 
 ## ✨ Funcionalidades
 
